@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Lionel Play - bande-annonce</title>
+<style>html,body{margin:0;height:100%;background:#000;overflow:hidden}#p{position:absolute;left:0;top:0;width:100%;height:100%}</style>
+</head><body><div id="p"></div>
+<script>
+// Page d'aide pour Lionel Play : lit une bande-annonce YouTube (adresse du type .../index.html#IDENTIFIANT_VIDEO)
+var key = (location.hash || '').replace('#', ''), player = null, ok = false, timer = null;
+function post(s) { try { parent.postMessage('lp-trailer:' + s, '*'); } catch (e) {} }
+function mk(muted) {
+  if (player) { try { player.destroy(); } catch (e) {} document.body.insertAdjacentHTML('afterbegin', '<div id="p"></div>'); }
+  player = new YT.Player('p', { videoId: key, width: '100%', height: '100%',
+    playerVars: { autoplay: 1, controls: 0, rel: 0, modestbranding: 1, playsinline: 1, iv_load_policy: 3, disablekb: 1, fs: 0, mute: muted ? 1 : 0, origin: location.origin },
+    events: {
+      onReady: function (e) { e.target.playVideo(); },
+      onStateChange: function (e) { if (e.data === 1) { ok = true; clearTimeout(timer); post('ok'); } if (e.data === 0) post('end'); },
+      onError: function () { post('error'); }
+    } });
+  if (!muted) timer = setTimeout(function () { if (!ok) mk(true); }, 6000);
+}
+window.onYouTubeIframeAPIReady = function () { if (key) mk(false); else post('error'); };
+var t = document.createElement('script'); t.src = 'https://www.youtube.com/iframe_api'; t.onerror = function () { post('error'); };
+document.head.appendChild(t);
+</script></body></html>
