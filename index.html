@@ -17,8 +17,19 @@ function mk(muted) {
       onStateChange: function (e) { if (e.data === 1) { ok = true; clearTimeout(timer); post('ok'); } if (e.data === 0) post('end'); },
       onError: function () { post('error'); }
     } });
-  if (!muted) timer = setTimeout(function () { if (!ok) mk(true); }, 6000);
+  // lecture avec le son bloquée par la TV ? on relance en sourdine, mais seulement si le lecteur n'a vraiment rien lancé
+  // (une pub ou un chargement en cours ne doit pas être interrompu)
+  if (!muted) timer = setTimeout(function () {
+    if (ok) return;
+    var st = -9; try { st = player.getPlayerState(); } catch (e) {}
+    if (st === -1 || st === 5 || st === -9) mk(true);
+    else timer = setTimeout(function () { if (!ok) mk(true); }, 14000);
+  }, 6000);
 }
+// l'appli peut demander de remettre le son (bande-annonce agrandie)
+window.addEventListener('message', function (e) {
+  if (e.data === 'lp-unmute' && player) { try { player.unMute(); player.setVolume(100); } catch (x) {} }
+});
 window.onYouTubeIframeAPIReady = function () { if (key) mk(false); else post('error'); };
 var t = document.createElement('script'); t.src = 'https://www.youtube.com/iframe_api'; t.onerror = function () { post('error'); };
 document.head.appendChild(t);
