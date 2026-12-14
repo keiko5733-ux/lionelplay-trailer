@@ -1,0 +1,1612 @@
+{
+ "vod": [
+  {
+   "id": "awd_osc",
+   "label": "Oscars",
+   "items": [
+    {
+     "t": "One Battle After Another",
+     "y": 2025,
+     "b": "Oscar · Meilleur film"
+    },
+    {
+     "t": "Anora",
+     "y": 2024,
+     "b": "Oscar · Meilleur film"
+    },
+    {
+     "t": "Oppenheimer",
+     "y": 2023,
+     "b": "Oscar · Meilleur film"
+    },
+    {
+     "t": "Everything Everywhere All at Once",
+     "y": 2022,
+     "b": "Oscar · Meilleur film"
+    },
+    {
+     "t": "CODA",
+     "y": 2021,
+     "b": "Oscar · Meilleur film"
+    },
+    {
+     "t": "Nomadland",
+     "y": 2020,
+     "b": "Oscar · Meilleur film"
+    },
+    {
+     "t": "Parasite",
+     "y": 2019,
+     "b": "Oscar · Meilleur film"
+    },
+    {
+     "t": "Green Book",
+     "y": 2018,
+     "b": "Oscar · Meilleur film"
+    },
+    {
+     "t": "The Shape of Water",
+     "y": 2017,
+     "b": "Oscar · Meilleur film"
+    },
+    {
+     "t": "Moonlight",
+     "y": 2016,
+     "b": "Oscar · Meilleur film"
+    },
+    {
+     "t": "Spotlight",
+     "y": 2015,
+     "b": "Oscar · Meilleur film"
+    },
+    {
+     "t": "Birdman",
+     "y": 2014,
+     "b": "Oscar · Meilleur film"
+    },
+    {
+     "t": "12 Years a Slave",
+     "y": 2013,
+     "b": "Oscar · Meilleur film"
+    },
+    {
+     "t": "Argo",
+     "y": 2012,
+     "b": "Oscar · Meilleur film"
+    },
+    {
+     "t": "The Artist",
+     "y": 2011,
+     "b": "Oscar · Meilleur film"
+    },
+    {
+     "t": "The King's Speech",
+     "y": 2010,
+     "b": "Oscar · Meilleur film"
+    },
+    {
+     "t": "The Hurt Locker",
+     "y": 2009,
+     "b": "Oscar · Meilleur film"
+    },
+    {
+     "t": "Slumdog Millionaire",
+     "y": 2008,
+     "b": "Oscar · Meilleur film"
+    },
+    {
+     "t": "No Country for Old Men",
+     "y": 2007,
+     "b": "Oscar · Meilleur film"
+    },
+    {
+     "t": "The Departed",
+     "y": 2006,
+     "b": "Oscar · Meilleur film"
+    },
+    {
+     "t": "Crash",
+     "y": 2005,
+     "b": "Oscar · Meilleur film"
+    },
+    {
+     "t": "Million Dollar Baby",
+     "y": 2004,
+     "b": "Oscar · Meilleur film"
+    },
+    {
+     "t": "The Lord of the Rings: The Return of the King",
+     "y": 2003,
+     "b": "Oscar · Meilleur film"
+    },
+    {
+     "t": "Chicago",
+     "y": 2002,
+     "b": "Oscar · Meilleur film"
+    },
+    {
+     "t": "A Beautiful Mind",
+     "y": 2001,
+     "b": "Oscar · Meilleur film"
+    },
+    {
+     "t": "Gladiator",
+     "y": 2000,
+     "b": "Oscar · Meilleur film"
+    },
+    {
+     "t": "American Beauty",
+     "y": 1999,
+     "b": "Oscar · Meilleur film"
+    },
+    {
+     "t": "Shakespeare in Love",
+     "y": 1998,
+     "b": "Oscar · Meilleur film"
+    },
+    {
+     "t": "Titanic",
+     "y": 1997,
+     "b": "Oscar · Meilleur film"
+    },
+    {
+     "t": "The English Patient",
+     "y": 1996,
+     "b": "Oscar · Meilleur film"
+    },
+    {
+     "t": "Braveheart",
+     "y": 1995,
+     "b": "Oscar · Meilleur film"
+    },
+    {
+     "t": "Forrest Gump",
+     "y": 1994,
+     "b": "Oscar · Meilleur film"
+    },
+    {
+     "t": "Schindler's List",
+     "y": 1993,
+     "b": "Oscar · Meilleur film"
+    },
+    {
+     "t": "Unforgiven",
+     "y": 1992,
+     "b": "Oscar · Meilleur film"
+    },
+    {
+     "t": "The Silence of the Lambs",
+     "y": 1991,
+     "b": "Oscar · Meilleur film"
+    },
+    {
+     "t": "Dances with Wolves",
+     "y": 1990,
+     "b": "Oscar · Meilleur film"
+    },
+    {
+     "t": "Driving Miss Daisy",
+     "y": 1989,
+     "b": "Oscar · Meilleur film"
+    },
+    {
+     "t": "Rain Man",
+     "y": 1988,
+     "b": "Oscar · Meilleur film"
+    },
+    {
+     "t": "The Last Emperor",
+     "y": 1987,
+     "b": "Oscar · Meilleur film"
+    },
+    {
+     "t": "Platoon",
+     "y": 1986,
+     "b": "Oscar · Meilleur film"
+    },
+    {
+     "t": "Out of Africa",
+     "y": 1985,
+     "b": "Oscar · Meilleur film"
+    }
+   ]
+  },
+  {
+   "id": "awd_ces",
+   "label": "Césars",
+   "items": [
+    {
+     "t": "L'Attachement",
+     "y": 2025,
+     "b": "César · Meilleur film"
+    },
+    {
+     "t": "Emilia Pérez",
+     "y": 2024,
+     "b": "César · Meilleur film"
+    },
+    {
+     "t": "Anatomie d'une chute",
+     "y": 2023,
+     "b": "César · Meilleur film"
+    },
+    {
+     "t": "La Nuit du 12",
+     "y": 2022,
+     "b": "César · Meilleur film"
+    },
+    {
+     "t": "Illusions perdues",
+     "y": 2021,
+     "b": "César · Meilleur film"
+    },
+    {
+     "t": "Adieu les cons",
+     "y": 2020,
+     "b": "César · Meilleur film"
+    },
+    {
+     "t": "Les Misérables",
+     "y": 2019,
+     "b": "César · Meilleur film"
+    },
+    {
+     "t": "Jusqu'à la garde",
+     "y": 2018,
+     "b": "César · Meilleur film"
+    },
+    {
+     "t": "120 battements par minute",
+     "y": 2017,
+     "b": "César · Meilleur film"
+    },
+    {
+     "t": "Elle",
+     "y": 2016,
+     "b": "César · Meilleur film"
+    },
+    {
+     "t": "Fatima",
+     "y": 2015,
+     "b": "César · Meilleur film"
+    },
+    {
+     "t": "Timbuktu",
+     "y": 2014,
+     "b": "César · Meilleur film"
+    },
+    {
+     "t": "Les Garçons et Guillaume, à table !",
+     "y": 2013,
+     "b": "César · Meilleur film"
+    },
+    {
+     "t": "Amour",
+     "y": 2012,
+     "b": "César · Meilleur film"
+    },
+    {
+     "t": "The Artist",
+     "y": 2011,
+     "b": "César · Meilleur film"
+    },
+    {
+     "t": "Des hommes et des dieux",
+     "y": 2010,
+     "b": "César · Meilleur film"
+    },
+    {
+     "t": "Un prophète",
+     "y": 2009,
+     "b": "César · Meilleur film"
+    },
+    {
+     "t": "Séraphine",
+     "y": 2008,
+     "b": "César · Meilleur film"
+    },
+    {
+     "t": "La Graine et le mulet",
+     "y": 2007,
+     "b": "César · Meilleur film"
+    },
+    {
+     "t": "Lady Chatterley",
+     "y": 2006,
+     "b": "César · Meilleur film"
+    },
+    {
+     "t": "De battre mon cœur s'est arrêté",
+     "y": 2005,
+     "b": "César · Meilleur film"
+    },
+    {
+     "t": "L'Esquive",
+     "y": 2004,
+     "b": "César · Meilleur film"
+    },
+    {
+     "t": "Les Invasions barbares",
+     "y": 2003,
+     "b": "César · Meilleur film"
+    },
+    {
+     "t": "Le Pianiste",
+     "y": 2002,
+     "b": "César · Meilleur film"
+    },
+    {
+     "t": "Le Fabuleux Destin d'Amélie Poulain",
+     "y": 2001,
+     "b": "César · Meilleur film"
+    },
+    {
+     "t": "Le Goût des autres",
+     "y": 2000,
+     "b": "César · Meilleur film"
+    },
+    {
+     "t": "Vénus beauté (institut)",
+     "y": 1999,
+     "b": "César · Meilleur film"
+    },
+    {
+     "t": "La Vie rîvée des anges",
+     "y": 1998,
+     "b": "César · Meilleur film"
+    },
+    {
+     "t": "On connaît la chanson",
+     "y": 1997,
+     "b": "César · Meilleur film"
+    },
+    {
+     "t": "Ridicule",
+     "y": 1996,
+     "b": "César · Meilleur film"
+    },
+    {
+     "t": "La Haine",
+     "y": 1995,
+     "b": "César · Meilleur film"
+    },
+    {
+     "t": "Les Roseaux sauvages",
+     "y": 1994,
+     "b": "César · Meilleur film"
+    },
+    {
+     "t": "Smoking / No Smoking",
+     "y": 1993,
+     "b": "César · Meilleur film"
+    },
+    {
+     "t": "Les Nuits fauves",
+     "y": 1992,
+     "b": "César · Meilleur film"
+    },
+    {
+     "t": "Tous les matins du monde",
+     "y": 1991,
+     "b": "César · Meilleur film"
+    },
+    {
+     "t": "Cyrano de Bergerac",
+     "y": 1990,
+     "b": "César · Meilleur film"
+    },
+    {
+     "t": "Trop belle pour toi",
+     "y": 1989,
+     "b": "César · Meilleur film"
+    },
+    {
+     "t": "Camille Claudel",
+     "y": 1988,
+     "b": "César · Meilleur film"
+    },
+    {
+     "t": "Au revoir les enfants",
+     "y": 1987,
+     "b": "César · Meilleur film"
+    },
+    {
+     "t": "Thérèse",
+     "y": 1986,
+     "b": "César · Meilleur film"
+    },
+    {
+     "t": "3 hommes et un couffin",
+     "y": 1985,
+     "b": "César · Meilleur film"
+    },
+    {
+     "t": "Les Ripoux",
+     "y": 1984,
+     "b": "César · Meilleur film"
+    }
+   ]
+  },
+  {
+   "id": "awd_pal",
+   "label": "Cannes",
+   "items": [
+    {
+     "t": "Un simple accident",
+     "y": 2025,
+     "b": "Palme d’or"
+    },
+    {
+     "t": "Anora",
+     "y": 2024,
+     "b": "Palme d’or"
+    },
+    {
+     "t": "Anatomie d'une chute",
+     "y": 2023,
+     "b": "Palme d’or"
+    },
+    {
+     "t": "Sans filtre",
+     "y": 2022,
+     "b": "Palme d’or"
+    },
+    {
+     "t": "Titane",
+     "y": 2021,
+     "b": "Palme d’or"
+    },
+    {
+     "t": "Parasite",
+     "y": 2019,
+     "b": "Palme d’or"
+    },
+    {
+     "t": "Une affaire de famille",
+     "y": 2018,
+     "b": "Palme d’or"
+    },
+    {
+     "t": "The Square",
+     "y": 2017,
+     "b": "Palme d’or"
+    },
+    {
+     "t": "Moi, Daniel Blake",
+     "y": 2016,
+     "b": "Palme d’or"
+    },
+    {
+     "t": "Dheepan",
+     "y": 2015,
+     "b": "Palme d’or"
+    },
+    {
+     "t": "Winter Sleep",
+     "y": 2014,
+     "b": "Palme d’or"
+    },
+    {
+     "t": "La Vie d'Adèle",
+     "y": 2013,
+     "b": "Palme d’or"
+    },
+    {
+     "t": "Amour",
+     "y": 2012,
+     "b": "Palme d’or"
+    },
+    {
+     "t": "The Tree of Life",
+     "y": 2011,
+     "b": "Palme d’or"
+    },
+    {
+     "t": "Oncle Boonmee",
+     "y": 2010,
+     "b": "Palme d’or"
+    },
+    {
+     "t": "Le Ruban blanc",
+     "y": 2009,
+     "b": "Palme d’or"
+    },
+    {
+     "t": "Entre les murs",
+     "y": 2008,
+     "b": "Palme d’or"
+    },
+    {
+     "t": "4 mois, 3 semaines et 2 jours",
+     "y": 2007,
+     "b": "Palme d’or"
+    },
+    {
+     "t": "Le Vent se lève",
+     "y": 2006,
+     "b": "Palme d’or"
+    },
+    {
+     "t": "L'Enfant",
+     "y": 2005,
+     "b": "Palme d’or"
+    },
+    {
+     "t": "Fahrenheit 9/11",
+     "y": 2004,
+     "b": "Palme d’or"
+    },
+    {
+     "t": "Elephant",
+     "y": 2003,
+     "b": "Palme d’or"
+    },
+    {
+     "t": "Le Pianiste",
+     "y": 2002,
+     "b": "Palme d’or"
+    },
+    {
+     "t": "La Chambre du fils",
+     "y": 2001,
+     "b": "Palme d’or"
+    },
+    {
+     "t": "Dancer in the Dark",
+     "y": 2000,
+     "b": "Palme d’or"
+    },
+    {
+     "t": "Rosetta",
+     "y": 1999,
+     "b": "Palme d’or"
+    },
+    {
+     "t": "L'Éternité et un jour",
+     "y": 1998,
+     "b": "Palme d’or"
+    },
+    {
+     "t": "L'Anguille",
+     "y": 1997,
+     "b": "Palme d’or"
+    },
+    {
+     "t": "Le Goût de la cerise",
+     "y": 1997,
+     "b": "Palme d’or"
+    },
+    {
+     "t": "Secrets & Lies",
+     "y": 1996,
+     "b": "Palme d’or"
+    },
+    {
+     "t": "Underground",
+     "y": 1995,
+     "b": "Palme d’or"
+    },
+    {
+     "t": "Pulp Fiction",
+     "y": 1994,
+     "b": "Palme d’or"
+    },
+    {
+     "t": "Adieu ma concubine",
+     "y": 1993,
+     "b": "Palme d’or"
+    },
+    {
+     "t": "La Leçon de piano",
+     "y": 1993,
+     "b": "Palme d’or"
+    },
+    {
+     "t": "The Best Intentions",
+     "y": 1992,
+     "b": "Palme d’or"
+    },
+    {
+     "t": "Barton Fink",
+     "y": 1991,
+     "b": "Palme d’or"
+    },
+    {
+     "t": "Wild at Heart",
+     "y": 1990,
+     "b": "Palme d’or"
+    },
+    {
+     "t": "Sex, Lies, and Videotape",
+     "y": 1989,
+     "b": "Palme d’or"
+    },
+    {
+     "t": "Pelle the Conqueror",
+     "y": 1988,
+     "b": "Palme d’or"
+    },
+    {
+     "t": "Sous le soleil de Satan",
+     "y": 1987,
+     "b": "Palme d’or"
+    },
+    {
+     "t": "The Mission",
+     "y": 1986,
+     "b": "Palme d’or"
+    },
+    {
+     "t": "When Father Was Away on Business",
+     "y": 1985,
+     "b": "Palme d’or"
+    }
+   ]
+  },
+  {
+   "id": "awd_gg",
+   "label": "Golden Globes",
+   "items": [
+    {
+     "t": "Hamnet",
+     "y": 2025,
+     "b": "Golden Globe · Drame"
+    },
+    {
+     "t": "One Battle After Another",
+     "y": 2025,
+     "b": "Golden Globe · Comédie"
+    },
+    {
+     "t": "The Brutalist",
+     "y": 2024,
+     "b": "Golden Globe · Drame"
+    },
+    {
+     "t": "Emilia Pérez",
+     "y": 2024,
+     "b": "Golden Globe · Comédie"
+    },
+    {
+     "t": "Oppenheimer",
+     "y": 2023,
+     "b": "Golden Globe · Drame"
+    },
+    {
+     "t": "Poor Things",
+     "y": 2023,
+     "b": "Golden Globe · Comédie"
+    },
+    {
+     "t": "The Fabelmans",
+     "y": 2022,
+     "b": "Golden Globe · Drame"
+    },
+    {
+     "t": "The Banshees of Inisherin",
+     "y": 2022,
+     "b": "Golden Globe · Comédie"
+    },
+    {
+     "t": "The Power of the Dog",
+     "y": 2021,
+     "b": "Golden Globe · Drame"
+    },
+    {
+     "t": "West Side Story",
+     "y": 2021,
+     "b": "Golden Globe · Comédie"
+    },
+    {
+     "t": "Nomadland",
+     "y": 2020,
+     "b": "Golden Globe · Drame"
+    },
+    {
+     "t": "Borat Subsequent Moviefilm",
+     "y": 2020,
+     "b": "Golden Globe · Comédie"
+    },
+    {
+     "t": "1917",
+     "y": 2019,
+     "b": "Golden Globe · Drame"
+    },
+    {
+     "t": "Once Upon a Time in Hollywood",
+     "y": 2019,
+     "b": "Golden Globe · Comédie"
+    },
+    {
+     "t": "Bohemian Rhapsody",
+     "y": 2018,
+     "b": "Golden Globe · Drame"
+    },
+    {
+     "t": "Green Book",
+     "y": 2018,
+     "b": "Golden Globe · Comédie"
+    },
+    {
+     "t": "Three Billboards Outside Ebbing, Missouri",
+     "y": 2017,
+     "b": "Golden Globe · Drame"
+    },
+    {
+     "t": "Lady Bird",
+     "y": 2017,
+     "b": "Golden Globe · Comédie"
+    },
+    {
+     "t": "Moonlight",
+     "y": 2016,
+     "b": "Golden Globe · Drame"
+    },
+    {
+     "t": "La La Land",
+     "y": 2016,
+     "b": "Golden Globe · Comédie"
+    },
+    {
+     "t": "The Revenant",
+     "y": 2015,
+     "b": "Golden Globe · Drame"
+    },
+    {
+     "t": "The Martian",
+     "y": 2015,
+     "b": "Golden Globe · Comédie"
+    },
+    {
+     "t": "Boyhood",
+     "y": 2014,
+     "b": "Golden Globe · Drame"
+    },
+    {
+     "t": "The Grand Budapest Hotel",
+     "y": 2014,
+     "b": "Golden Globe · Comédie"
+    },
+    {
+     "t": "12 Years a Slave",
+     "y": 2013,
+     "b": "Golden Globe · Drame"
+    },
+    {
+     "t": "American Hustle",
+     "y": 2013,
+     "b": "Golden Globe · Comédie"
+    },
+    {
+     "t": "Argo",
+     "y": 2012,
+     "b": "Golden Globe · Drame"
+    },
+    {
+     "t": "Les Misérables",
+     "y": 2012,
+     "b": "Golden Globe · Comédie"
+    },
+    {
+     "t": "The Descendants",
+     "y": 2011,
+     "b": "Golden Globe · Drame"
+    },
+    {
+     "t": "The Artist",
+     "y": 2011,
+     "b": "Golden Globe · Comédie"
+    },
+    {
+     "t": "The Social Network",
+     "y": 2010,
+     "b": "Golden Globe · Drame"
+    },
+    {
+     "t": "The Kids Are All Right",
+     "y": 2010,
+     "b": "Golden Globe · Comédie"
+    },
+    {
+     "t": "Avatar",
+     "y": 2009,
+     "b": "Golden Globe · Drame"
+    },
+    {
+     "t": "The Hangover",
+     "y": 2009,
+     "b": "Golden Globe · Comédie"
+    },
+    {
+     "t": "Slumdog Millionaire",
+     "y": 2008,
+     "b": "Golden Globe · Drame"
+    },
+    {
+     "t": "Vicky Cristina Barcelona",
+     "y": 2008,
+     "b": "Golden Globe · Comédie"
+    },
+    {
+     "t": "Atonement",
+     "y": 2007,
+     "b": "Golden Globe · Drame"
+    },
+    {
+     "t": "Sweeney Todd",
+     "y": 2007,
+     "b": "Golden Globe · Comédie"
+    },
+    {
+     "t": "Babel",
+     "y": 2006,
+     "b": "Golden Globe · Drame"
+    },
+    {
+     "t": "Dreamgirls",
+     "y": 2006,
+     "b": "Golden Globe · Comédie"
+    },
+    {
+     "t": "Brokeback Mountain",
+     "y": 2005,
+     "b": "Golden Globe · Drame"
+    },
+    {
+     "t": "Walk the Line",
+     "y": 2005,
+     "b": "Golden Globe · Comédie"
+    },
+    {
+     "t": "The Aviator",
+     "y": 2004,
+     "b": "Golden Globe · Drame"
+    },
+    {
+     "t": "Sideways",
+     "y": 2004,
+     "b": "Golden Globe · Comédie"
+    },
+    {
+     "t": "The Lord of the Rings: The Return of the King",
+     "y": 2003,
+     "b": "Golden Globe · Drame"
+    },
+    {
+     "t": "Lost in Translation",
+     "y": 2003,
+     "b": "Golden Globe · Comédie"
+    },
+    {
+     "t": "The Hours",
+     "y": 2002,
+     "b": "Golden Globe · Drame"
+    },
+    {
+     "t": "Chicago",
+     "y": 2002,
+     "b": "Golden Globe · Comédie"
+    },
+    {
+     "t": "A Beautiful Mind",
+     "y": 2001,
+     "b": "Golden Globe · Drame"
+    },
+    {
+     "t": "Moulin Rouge!",
+     "y": 2001,
+     "b": "Golden Globe · Comédie"
+    },
+    {
+     "t": "Gladiator",
+     "y": 2000,
+     "b": "Golden Globe · Drame"
+    },
+    {
+     "t": "Almost Famous",
+     "y": 2000,
+     "b": "Golden Globe · Comédie"
+    },
+    {
+     "t": "American Beauty",
+     "y": 1999,
+     "b": "Golden Globe · Drame"
+    },
+    {
+     "t": "Toy Story 2",
+     "y": 1999,
+     "b": "Golden Globe · Comédie"
+    },
+    {
+     "t": "Saving Private Ryan",
+     "y": 1998,
+     "b": "Golden Globe · Drame"
+    },
+    {
+     "t": "Shakespeare in Love",
+     "y": 1998,
+     "b": "Golden Globe · Comédie"
+    },
+    {
+     "t": "Titanic",
+     "y": 1997,
+     "b": "Golden Globe · Drame"
+    },
+    {
+     "t": "As Good as It Gets",
+     "y": 1997,
+     "b": "Golden Globe · Comédie"
+    },
+    {
+     "t": "The English Patient",
+     "y": 1996,
+     "b": "Golden Globe · Drame"
+    },
+    {
+     "t": "Evita",
+     "y": 1996,
+     "b": "Golden Globe · Comédie"
+    },
+    {
+     "t": "Sense and Sensibility",
+     "y": 1995,
+     "b": "Golden Globe · Drame"
+    },
+    {
+     "t": "Babe",
+     "y": 1995,
+     "b": "Golden Globe · Comédie"
+    },
+    {
+     "t": "Forrest Gump",
+     "y": 1994,
+     "b": "Golden Globe · Drame"
+    },
+    {
+     "t": "The Lion King",
+     "y": 1994,
+     "b": "Golden Globe · Comédie"
+    },
+    {
+     "t": "Schindler's List",
+     "y": 1993,
+     "b": "Golden Globe · Drame"
+    },
+    {
+     "t": "Mrs. Doubtfire",
+     "y": 1993,
+     "b": "Golden Globe · Comédie"
+    },
+    {
+     "t": "Scent of a Woman",
+     "y": 1992,
+     "b": "Golden Globe · Drame"
+    },
+    {
+     "t": "The Player",
+     "y": 1992,
+     "b": "Golden Globe · Comédie"
+    },
+    {
+     "t": "Bugsy",
+     "y": 1991,
+     "b": "Golden Globe · Drame"
+    },
+    {
+     "t": "Beauty and the Beast",
+     "y": 1991,
+     "b": "Golden Globe · Comédie"
+    },
+    {
+     "t": "Dances with Wolves",
+     "y": 1990,
+     "b": "Golden Globe · Drame"
+    },
+    {
+     "t": "Green Card",
+     "y": 1990,
+     "b": "Golden Globe · Comédie"
+    },
+    {
+     "t": "Born on the Fourth of July",
+     "y": 1989,
+     "b": "Golden Globe · Drame"
+    },
+    {
+     "t": "Driving Miss Daisy",
+     "y": 1989,
+     "b": "Golden Globe · Comédie"
+    },
+    {
+     "t": "Rain Man",
+     "y": 1988,
+     "b": "Golden Globe · Drame"
+    },
+    {
+     "t": "Working Girl",
+     "y": 1988,
+     "b": "Golden Globe · Comédie"
+    },
+    {
+     "t": "The Last Emperor",
+     "y": 1987,
+     "b": "Golden Globe · Drame"
+    },
+    {
+     "t": "Hope and Glory",
+     "y": 1987,
+     "b": "Golden Globe · Comédie"
+    },
+    {
+     "t": "Platoon",
+     "y": 1986,
+     "b": "Golden Globe · Drame"
+    },
+    {
+     "t": "Hannah and Her Sisters",
+     "y": 1986,
+     "b": "Golden Globe · Comédie"
+    },
+    {
+     "t": "Out of Africa",
+     "y": 1985,
+     "b": "Golden Globe · Drame"
+    },
+    {
+     "t": "Prizzi's Honor",
+     "y": 1985,
+     "b": "Golden Globe · Comédie"
+    }
+   ]
+  },
+  {
+   "id": "awd_sun",
+   "label": "Sundance",
+   "items": [
+    {
+     "t": "In the Summers",
+     "y": 2024,
+     "b": "Sundance · Grand prix du jury"
+    },
+    {
+     "t": "A Thousand and One",
+     "y": 2023,
+     "b": "Sundance · Grand prix du jury"
+    },
+    {
+     "t": "Nanny",
+     "y": 2022,
+     "b": "Sundance · Grand prix du jury"
+    },
+    {
+     "t": "CODA",
+     "y": 2021,
+     "b": "Sundance · Grand prix du jury"
+    },
+    {
+     "t": "Minari",
+     "y": 2020,
+     "b": "Sundance · Grand prix du jury"
+    },
+    {
+     "t": "Clemency",
+     "y": 2019,
+     "b": "Sundance · Grand prix du jury"
+    },
+    {
+     "t": "The Miseducation of Cameron Post",
+     "y": 2018,
+     "b": "Sundance · Grand prix du jury"
+    },
+    {
+     "t": "The Birth of a Nation",
+     "y": 2016,
+     "b": "Sundance · Grand prix du jury"
+    },
+    {
+     "t": "Me and Earl and the Dying Girl",
+     "y": 2015,
+     "b": "Sundance · Grand prix du jury"
+    },
+    {
+     "t": "Whiplash",
+     "y": 2014,
+     "b": "Sundance · Grand prix du jury"
+    },
+    {
+     "t": "Fruitvale Station",
+     "y": 2013,
+     "b": "Sundance · Grand prix du jury"
+    },
+    {
+     "t": "Beasts of the Southern Wild",
+     "y": 2012,
+     "b": "Sundance · Grand prix du jury"
+    },
+    {
+     "t": "Like Crazy",
+     "y": 2011,
+     "b": "Sundance · Grand prix du jury"
+    },
+    {
+     "t": "Winter's Bone",
+     "y": 2010,
+     "b": "Sundance · Grand prix du jury"
+    },
+    {
+     "t": "Precious",
+     "y": 2009,
+     "b": "Sundance · Grand prix du jury"
+    },
+    {
+     "t": "Frozen River",
+     "y": 2008,
+     "b": "Sundance · Grand prix du jury"
+    },
+    {
+     "t": "Quinceañera",
+     "y": 2006,
+     "b": "Sundance · Grand prix du jury"
+    },
+    {
+     "t": "Primer",
+     "y": 2004,
+     "b": "Sundance · Grand prix du jury"
+    },
+    {
+     "t": "American Splendor",
+     "y": 2003,
+     "b": "Sundance · Grand prix du jury"
+    },
+    {
+     "t": "Personal Velocity",
+     "y": 2002,
+     "b": "Sundance · Grand prix du jury"
+    },
+    {
+     "t": "The Believer",
+     "y": 2001,
+     "b": "Sundance · Grand prix du jury"
+    },
+    {
+     "t": "Girlfight",
+     "y": 2000,
+     "b": "Sundance · Grand prix du jury"
+    },
+    {
+     "t": "You Can Count on Me",
+     "y": 2000,
+     "b": "Sundance · Grand prix du jury"
+    },
+    {
+     "t": "Three Seasons",
+     "y": 1999,
+     "b": "Sundance · Grand prix du jury"
+    },
+    {
+     "t": "Slam",
+     "y": 1998,
+     "b": "Sundance · Grand prix du jury"
+    },
+    {
+     "t": "Sunday",
+     "y": 1997,
+     "b": "Sundance · Grand prix du jury"
+    },
+    {
+     "t": "Welcome to the Dollhouse",
+     "y": 1996,
+     "b": "Sundance · Grand prix du jury"
+    },
+    {
+     "t": "The Brothers McMullen",
+     "y": 1995,
+     "b": "Sundance · Grand prix du jury"
+    },
+    {
+     "t": "Ruby in Paradise",
+     "y": 1993,
+     "b": "Sundance · Grand prix du jury"
+    },
+    {
+     "t": "In the Soup",
+     "y": 1992,
+     "b": "Sundance · Grand prix du jury"
+    },
+    {
+     "t": "Poison",
+     "y": 1991,
+     "b": "Sundance · Grand prix du jury"
+    },
+    {
+     "t": "True Love",
+     "y": 1989,
+     "b": "Sundance · Grand prix du jury"
+    },
+    {
+     "t": "Smooth Talk",
+     "y": 1986,
+     "b": "Sundance · Grand prix du jury"
+    },
+    {
+     "t": "Blood Simple",
+     "y": 1985,
+     "b": "Sundance · Grand prix du jury"
+    }
+   ]
+  },
+  {
+   "id": "awd_alp",
+   "label": "Alpe d’Huez",
+   "items": [
+    {
+     "t": "38, quai des Orfèvres",
+     "y": 2023,
+     "b": "Alpe d’Huez · Grand prix"
+    },
+    {
+     "t": "Irréductible",
+     "y": 2022,
+     "b": "Alpe d’Huez · Grand prix"
+    },
+    {
+     "t": "Mon bébé",
+     "y": 2019,
+     "b": "Alpe d’Huez · Grand prix"
+    },
+    {
+     "t": "La Finale",
+     "y": 2018,
+     "b": "Alpe d’Huez · Grand prix"
+    },
+    {
+     "t": "Mariage à l’anglaise",
+     "y": 2013,
+     "b": "Alpe d’Huez · Grand prix"
+    },
+    {
+     "t": "Radiostars",
+     "y": 2012,
+     "b": "Alpe d’Huez · Grand prix"
+    }
+   ]
+  },
+  {
+   "id": "awd_qp",
+   "label": "Queer Palm",
+   "items": [
+    {
+     "t": "Monster",
+     "y": 2023,
+     "b": "Queer Palm"
+    },
+    {
+     "t": "Joyland",
+     "y": 2022,
+     "b": "Queer Palm"
+    },
+    {
+     "t": "Portrait de la jeune fille en feu",
+     "y": 2019,
+     "b": "Queer Palm"
+    },
+    {
+     "t": "Girl",
+     "y": 2018,
+     "b": "Queer Palm"
+    },
+    {
+     "t": "120 battements par minute",
+     "y": 2017,
+     "b": "Queer Palm"
+    },
+    {
+     "t": "La Vie de Thérèse",
+     "y": 2016,
+     "b": "Queer Palm"
+    },
+    {
+     "t": "Carol",
+     "y": 2015,
+     "b": "Queer Palm"
+    },
+    {
+     "t": "Pride",
+     "y": 2014,
+     "b": "Queer Palm"
+    },
+    {
+     "t": "Laurence Anyways",
+     "y": 2012,
+     "b": "Queer Palm"
+    },
+    {
+     "t": "Skoonheid",
+     "y": 2011,
+     "b": "Queer Palm"
+    },
+    {
+     "t": "Kaboom",
+     "y": 2010,
+     "b": "Queer Palm"
+    }
+   ]
+  },
+  {
+   "id": "awd_ted",
+   "label": "Teddy Award",
+   "items": [
+    {
+     "t": "Lesbian Space Princess",
+     "y": 2025,
+     "b": "Teddy Award"
+    },
+    {
+     "t": "All Shall Be Well",
+     "y": 2024,
+     "b": "Teddy Award"
+    },
+    {
+     "t": "All the Colours of the World Are Between Black and White",
+     "y": 2023,
+     "b": "Teddy Award"
+    },
+    {
+     "t": "No Hard Feelings",
+     "y": 2020,
+     "b": "Teddy Award"
+    },
+    {
+     "t": "Tinta Bruta",
+     "y": 2018,
+     "b": "Teddy Award"
+    },
+    {
+     "t": "Une femme fantastique",
+     "y": 2017,
+     "b": "Teddy Award"
+    },
+    {
+     "t": "Tomcat",
+     "y": 2016,
+     "b": "Teddy Award"
+    },
+    {
+     "t": "Nasty Baby",
+     "y": 2015,
+     "b": "Teddy Award"
+    },
+    {
+     "t": "The Way He Looks",
+     "y": 2014,
+     "b": "Teddy Award"
+    },
+    {
+     "t": "Keep the Lights On",
+     "y": 2012,
+     "b": "Teddy Award"
+    },
+    {
+     "t": "The Kids Are All Right",
+     "y": 2010,
+     "b": "Teddy Award"
+    },
+    {
+     "t": "Wild Side",
+     "y": 2004,
+     "b": "Teddy Award"
+    },
+    {
+     "t": "Hedwig and the Angry Inch",
+     "y": 2001,
+     "b": "Teddy Award"
+    },
+    {
+     "t": "Show Me Love",
+     "y": 1999,
+     "b": "Teddy Award"
+    },
+    {
+     "t": "All Over Me",
+     "y": 1997,
+     "b": "Teddy Award"
+    },
+    {
+     "t": "The Watermelon Woman",
+     "y": 1996,
+     "b": "Teddy Award"
+    },
+    {
+     "t": "The Last Supper",
+     "y": 1995,
+     "b": "Teddy Award"
+    },
+    {
+     "t": "Go Fish",
+     "y": 1994,
+     "b": "Teddy Award"
+    },
+    {
+     "t": "Poison",
+     "y": 1991,
+     "b": "Teddy Award"
+    },
+    {
+     "t": "La Loi du désir",
+     "y": 1987,
+     "b": "Teddy Award"
+    }
+   ]
+  },
+  {
+   "id": "awd_cc",
+   "label": "Chéries-Chéris",
+   "items": [
+    {
+     "t": "The Summer with Carmen",
+     "y": 2023,
+     "b": "Chéries-Chéris · Grand prix"
+    },
+    {
+     "t": "Joyland",
+     "y": 2022,
+     "b": "Chéries-Chéris · Grand prix"
+    },
+    {
+     "t": "The Harvesters",
+     "y": 2018,
+     "b": "Chéries-Chéris · Grand prix"
+    },
+    {
+     "t": "Call Me by Your Name",
+     "y": 2017,
+     "b": "Chéries-Chéris · Grand prix"
+    },
+    {
+     "t": "The Ornithologist",
+     "y": 2016,
+     "b": "Chéries-Chéris · Grand prix"
+    },
+    {
+     "t": "Where There Is Shade",
+     "y": 2015,
+     "b": "Chéries-Chéris · Grand prix"
+    },
+    {
+     "t": "The Smell of Us",
+     "y": 2014,
+     "b": "Chéries-Chéris · Grand prix"
+    },
+    {
+     "t": "Noor",
+     "y": 2013,
+     "b": "Chéries-Chéris · Grand prix"
+    },
+    {
+     "t": "Facing Mirrors",
+     "y": 2012,
+     "b": "Chéries-Chéris · Grand prix"
+    },
+    {
+     "t": "Romeos",
+     "y": 2011,
+     "b": "Chéries-Chéris · Grand prix"
+    },
+    {
+     "t": "Uncle David",
+     "y": 2010,
+     "b": "Chéries-Chéris · Grand prix"
+    }
+   ]
+  }
+ ],
+ "series": [
+  {
+   "id": "awd_emm",
+   "label": "Emmy Awards",
+   "items": [
+    {
+     "t": "The Pitt",
+     "y": 2025,
+     "b": "Emmy · Série dramatique"
+    },
+    {
+     "t": "Shōgun",
+     "y": 2024,
+     "b": "Emmy · Série dramatique"
+    },
+    {
+     "t": "Succession",
+     "y": 2018,
+     "b": "Emmy · Série dramatique"
+    },
+    {
+     "t": "The Handmaid's Tale",
+     "y": 2017,
+     "b": "Emmy · Série dramatique"
+    },
+    {
+     "t": "The Crown",
+     "y": 2016,
+     "b": "Emmy · Série dramatique"
+    },
+    {
+     "t": "Homeland",
+     "y": 2011,
+     "b": "Emmy · Série dramatique"
+    },
+    {
+     "t": "Game of Thrones",
+     "y": 2011,
+     "b": "Emmy · Série dramatique"
+    },
+    {
+     "t": "Breaking Bad",
+     "y": 2008,
+     "b": "Emmy · Série dramatique"
+    },
+    {
+     "t": "Mad Men",
+     "y": 2007,
+     "b": "Emmy · Série dramatique"
+    },
+    {
+     "t": "Lost",
+     "y": 2004,
+     "b": "Emmy · Série dramatique"
+    },
+    {
+     "t": "24",
+     "y": 2001,
+     "b": "Emmy · Série dramatique"
+    },
+    {
+     "t": "The West Wing",
+     "y": 1999,
+     "b": "Emmy · Série dramatique"
+    },
+    {
+     "t": "The Sopranos",
+     "y": 1999,
+     "b": "Emmy · Série dramatique"
+    }
+   ]
+  },
+  {
+   "id": "awd_ggs",
+   "label": "Golden Globes",
+   "items": [
+    {
+     "t": "The Pitt",
+     "y": 2025,
+     "b": "Golden Globe · Série dramatique"
+    },
+    {
+     "t": "The Studio",
+     "y": 2025,
+     "b": "Golden Globe · Série comédie"
+    },
+    {
+     "t": "Adolescence",
+     "y": 2025,
+     "b": "Golden Globe · Mini-série"
+    },
+    {
+     "t": "Shōgun",
+     "y": 2024,
+     "b": "Golden Globe · Série dramatique"
+    },
+    {
+     "t": "Baby Reindeer",
+     "y": 2024,
+     "b": "Golden Globe · Mini-série"
+    },
+    {
+     "t": "Hacks",
+     "y": 2021,
+     "b": "Golden Globe · Série comédie"
+    }
+   ]
+  }
+ ]
+}
